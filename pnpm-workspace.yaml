@@ -1,15 +1,17 @@
-packages:
-  # all packages in subdirs of packages/ and components/
-  - 'workspace-a'
-  - 'workspace-b'
-  - 'shared/*'
-  - 'utils/**/'
-  # exclude packages that are inside test directories
-  - '!**/tests/**'
-
-catalog:
-  cross-env: 5.0.5
-
-catalogs:
-  next:
-    cross-env: 7.0.3
+{
+  "packages": [
+    "workspace-a",
+    "workspace-b",
+    "shared/*",
+    "utils/**/",
+    "!**/tests/**"
+  ],
+  "catalog": {
+    "cross-env": "10.1.0"
+  },
+  "catalogs": {
+    "next": {
+      "cross-env": "10.1.0"
+    }
+  }
+}
